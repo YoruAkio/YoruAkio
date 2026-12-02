@@ -46,13 +46,13 @@ I'm a self-taught developer from Indonesia on a 4+ year coding journey. I starte
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 1,314 hrs 30 mins
+Total Time: 1,329 hrs 16 mins
 
-TypeScript                         522 hrs 42 mins       █████████▒░░░░░░░░░░░░░░░   37.69 %
-JavaScript                         267 hrs 8 mins        ████▓░░░░░░░░░░░░░░░░░░░░   19.26 %
-C++                                65 hrs 50 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.75 %
-Python                             53 hrs 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 %
-Swift                              24 hrs 46 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.79 %
+TypeScript                         522 hrs 42 mins       █████████▒░░░░░░░░░░░░░░░   37.28 %
+JavaScript                         267 hrs 8 mins        ████▓░░░░░░░░░░░░░░░░░░░░   19.05 %
+C++                                65 hrs 50 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.70 %
+Python                             54 hrs 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 %
+Go                                 26 hrs 45 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.91 %
 ```
 
 <!--END_SECTION:waka-->
