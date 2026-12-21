@@ -1,0 +1,113 @@
+{
+  "username": "YoruAkio",
+  "prompt": "yoruakio@github",
+  "fields": [
+    {
+      "key": "OS",
+      "value": "Linux, macOS",
+      "icons": ["linux", "apple"]
+    },
+    {
+      "key": "Uptime",
+      "value": "{{uptime}}"
+    },
+    {
+      "key": "Host",
+      "value": "Indonesia (UTC+7)"
+    },
+    {
+      "key": "Role",
+      "value": "Full-stack Developer"
+    }
+  ],
+  "techStack": [
+    [
+      { "label": "TypeScript", "icon": "typescript" },
+      { "label": "JavaScript", "icon": "javascript" },
+      { "label": "Go", "icon": "go" },
+      { "label": "C++", "icon": "cplusplus" },
+      { "label": "Rust", "icon": "rust" },
+      { "label": "Python", "icon": "python" }
+    ],
+    [
+      { "label": "React", "icon": "react" },
+      { "label": "Next.js", "icon": "nextdotjs" },
+      { "label": "Bun", "icon": "bun" },
+      { "label": "Node.js", "icon": "nodedotjs" },
+      { "label": "Postgres", "icon": "postgresql" },
+      { "label": "MongoDB", "icon": "mongodb" }
+    ]
+  ],
+  "wakatime": {
+    "limit": 5,
+    "ignoredLanguages": [
+      "TEXT",
+      "Text",
+      "EJS",
+      "CSS",
+      "Other",
+      "Bash",
+      "Markdown",
+      "JSON",
+      "YAML",
+      "TOML",
+      "Git Config",
+      "INI"
+    ]
+  },
+  "contact": [
+    { "key": "Web", "value": "yoruakio.xyz", "icon": "globe" },
+    { "key": "X", "value": "@YoruAkio", "icon": "x" },
+    { "key": "Discord", "value": "@yoruakio", "icon": "discord" },
+    { "key": "Support", "value": "ko-fi.com/yoruakio", "icon": "kofi" }
+  ],
+  "buttons": [
+    { "id": "website", "title": "Website", "subtitle": "yoruakio.xyz", "icon": "globe", "url": "https://yoruakio.xyz", "accent": "blue" },
+    { "id": "twitter", "title": "X / Twitter", "subtitle": "@YoruAkio", "icon": "x", "url": "https://x.com/YoruAkio", "accent": "text" },
+    { "id": "discord", "title": "Discord", "subtitle": "@yoruakio", "icon": "discord", "url": "https://discord.com/users/919841186246692886", "accent": "blue" },
+    { "id": "kofi", "title": "Ko-fi", "subtitle": "Support my work", "icon": "kofi", "url": "https://ko-fi.com/yoruakio", "accent": "pink" },
+    { "id": "saweria", "title": "Saweria", "subtitle": "Donate via Saweria", "icon": "coffee", "url": "https://saweria.co/yoruakio", "accent": "green" }
+  ],
+  "themes": {
+    "dark": {
+      "text": "#e6edf3",
+      "subtext0": "#8b949e",
+      "overlay0": "#6e7681",
+      "overlay1": "#8b949e",
+      "pillBg": "rgba(110,118,129,0.16)",
+      "pillBorder": "rgba(240,246,252,0.14)",
+      "trackBg": "rgba(110,118,129,0.22)",
+      "divider": "rgba(240,246,252,0.14)",
+      "dots": "rgba(139,148,158,0.40)",
+      "header": "#58a6ff",
+      "key": "#79c0ff",
+      "link": "#58a6ff",
+      "green": "#3fb950",
+      "yellow": "#e3b341",
+      "peach": "#ffa657",
+      "mauve": "#d2a8ff",
+      "blue": "#58a6ff",
+      "pink": "#f778ba"
+    },
+    "light": {
+      "text": "#1f2328",
+      "subtext0": "#656d76",
+      "overlay0": "#6e7781",
+      "overlay1": "#656d76",
+      "pillBg": "rgba(175,184,193,0.22)",
+      "pillBorder": "rgba(31,35,40,0.15)",
+      "trackBg": "rgba(175,184,193,0.28)",
+      "divider": "rgba(31,35,40,0.15)",
+      "dots": "rgba(101,109,118,0.38)",
+      "header": "#0969da",
+      "key": "#0550ae",
+      "link": "#0969da",
+      "green": "#1a7f37",
+      "yellow": "#9a6700",
+      "peach": "#bc4c00",
+      "mauve": "#8250df",
+      "blue": "#0969da",
+      "pink": "#bf3989"
+    }
+  }
+}
