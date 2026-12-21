@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="56" viewBox="0 0 344 56" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'DejaVu Sans Mono', Consolas, ui-monospace, monospace">
+<rect x="4" y="1" width="336" height="54" rx="10" fill="rgba(110,118,129,0.16)"/>
+<rect x="17" y="12" width="32" height="32" rx="8" fill="rgba(110,118,129,0.22)"/>
+<svg x="24.00" y="19.00" width="18.00" height="18.00" viewBox="0 0 24 24"><path fill="#E6EDF3" stroke="none" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+<text x="61" y="26" font-size="13" font-weight="700" fill="#e6edf3">X / Twitter</text>
+<text x="61" y="41" font-size="11.5" fill="#8b949e">@YoruAkio</text>
+<svg x="310.00" y="21.00" width="14.00" height="14.00" viewBox="0 0 24 24" fill="none" stroke="#6e7681" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+</svg>
