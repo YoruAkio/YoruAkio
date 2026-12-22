@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-22T13:25:22.148Z",
+  "updatedAt": "2026-12-22T22:43:05.541Z",
   "source": "live",
-  "totalSeconds": 4869762,
-  "totalText": "1,352h 42m",
+  "totalSeconds": 4876422,
+  "totalText": "1,354h 33m",
   "languages": [
     {
       "name": "TypeScript",
-      "totalSeconds": 1886104,
-      "text": "523h 55m",
-      "percent": 36.12
+      "totalSeconds": 1888963,
+      "text": "524h 42m",
+      "percent": 36.09
     },
     {
       "name": "JavaScript",
       "totalSeconds": 962015,
       "text": "267h 13m",
-      "percent": 18.42
+      "percent": 18.38
     },
     {
       "name": "C++",
-      "totalSeconds": 255455,
-      "text": "70h 57m",
+      "totalSeconds": 255772,
+      "text": "71h 2m",
       "percent": 4.89
     },
     {
@@ -30,15 +30,15 @@
     },
     {
       "name": "Go",
-      "totalSeconds": 123031,
+      "totalSeconds": 123058,
       "text": "34h 10m",
-      "percent": 2.36
+      "percent": 2.35
     }
   ],
   "weekly": {
-    "totalSeconds": 26008,
-    "totalText": "7h 13m",
+    "totalSeconds": 30313,
+    "totalText": "8h 25m",
     "topOs": "Linux",
-    "topOsPercent": 70
+    "topOsPercent": 61
   }
 }
