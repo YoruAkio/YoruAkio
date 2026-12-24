@@ -1816,7 +1816,7 @@
 <text x="398" y="85" font-size="12.5" fill="#6e7681">·</text>
 <text x="412" y="85" font-size="12.5" font-weight="600" fill="#79c0ff">Uptime:</text>
 <line x1="474.7" y1="81.5" x2="848.0" y2="81.5" stroke="rgba(139,148,158,0.40)" stroke-width="1.5" stroke-dasharray="1.5 5.5"/>
-<text x="1016" y="85" text-anchor="end" font-size="12.5" fill="#3fb950">4 yrs, 11 mos, 6 days</text>
+<text x="1016" y="85" text-anchor="end" font-size="12.5" fill="#3fb950">4 yrs, 11 mos, 7 days</text>
 <text x="398" y="106" font-size="12.5" fill="#6e7681">·</text>
 <text x="412" y="106" font-size="12.5" font-weight="600" fill="#79c0ff">Host:</text>
 <line x1="459.6" y1="102.5" x2="878.1" y2="102.5" stroke="rgba(139,148,158,0.40)" stroke-width="1.5" stroke-dasharray="1.5 5.5"/>
