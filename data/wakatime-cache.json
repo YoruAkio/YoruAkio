@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:22:12.391Z",
+  "updatedAt": "2026-12-26T21:20:37.682Z",
   "source": "live",
   "totalSeconds": 4895371,
   "totalText": "1,359h 49m",
@@ -36,9 +36,9 @@
     }
   ],
   "weekly": {
-    "totalSeconds": 32137,
-    "totalText": "8h 55m",
+    "totalSeconds": 32468,
+    "totalText": "9h 1m",
     "topOs": "Windows",
-    "topOsPercent": 70
+    "topOsPercent": 63
   }
 }
